@@ -1,0 +1,9 @@
+edition = "2024"
+group_imports = "StdExternalCrate"
+hard_tabs = true
+imports_granularity = "Crate"
+max_width = 127
+newline_style = "Unix"
+reorder_imports = true
+tab_spaces = 3
+trailing_comma = "Never"
